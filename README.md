@@ -1,4 +1,3 @@
-<img width="1920" height="1243" alt="Screenshot 2026-12-28 at 23 15 58" src="https://github.com/user-attachments/assets/af34854f-e615-4275-8513-bc94e9ff2a73" /># 🧠 Student Mental Health Prediction – Machine Learning Project
 
 An end-to-end Machine Learning web application that explores the relationship between students' social media usage, lifestyle habits, and mental well-being.
 
@@ -10,6 +9,7 @@ The application uses a trained Machine Learning model to predict a student's men
 
 Backend: https://mental-health-score-1-h1sm.onrender.com
 
+![Uploading Screenshot 2026-12-28 at 23.19.50.png…]()
 
 📌 Project Overview
 
