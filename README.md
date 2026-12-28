@@ -1,4 +1,3 @@
-
 An end-to-end Machine Learning web application that explores the relationship between students' social media usage, lifestyle habits, and mental well-being.
 
 The application uses a trained Machine Learning model to predict a student's mental health score based on factors such as social media usage, sleep, study hours, physical activity, and stress level.
