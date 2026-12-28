@@ -9,7 +9,6 @@ The application uses a trained Machine Learning model to predict a student's men
 
 Backend: https://mental-health-score-1-h1sm.onrender.com
 
-![Uploading Screenshot 2026-12-28 at 23.19.50.png…]()
 
 📌 Project Overview
 
